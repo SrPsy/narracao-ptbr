@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Testes e cobertura
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Arquivos locais de trabalho (roteiros e áudios não vão para o repositório)
+*.mp3
+*.wav
+*.ogg
+roteiros/
