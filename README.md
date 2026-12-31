@@ -126,6 +126,30 @@ com IA. O projeto nasceu do fluxo real de produção dele: roteiro curto,
 narração frase a frase e aprovação do áudio pelo ouvido antes de montar
 o vídeo.
 
+Os créditos do conteúdo e das ferramentas que inspiraram este fluxo vão
+para os criadores originais:
+
+- **@aprendefatos** (TikTok) — referência de formato de vídeo curto de
+  curiosidade: um tema só, situação real, participação do público e
+  duração de 60–75 segundos, que definiu a meta do estimador de duração.
+- **Arquivo do Medo (@arquivodomedo3)** (TikTok) — referência de
+  narração de terror em frases curtas com pausas dramáticas, que inspirou
+  a quebra de roteiro frase a frase.
+- **[Pocket TTS](https://github.com/kyutai-labs/pocket-tts)**, da
+  **Kyutai** (autores: Manu Orsini, Simon Rouard, Gabriel De Marmiesse,
+  Václav Volhejn, Neil Zeghidour e Alexandre Défossez) — TTS open source
+  com clonagem de voz usado no fluxo de narração. Código MIT, pesos
+  CC BY 4.0.
+- **[Kokoro](https://github.com/hexgrad/kokoro)**, de **hexgrad** —
+  modelo TTS open-weight (Apache 2.0) usado como voz pronta de reserva.
+- **[Humanizer](https://github.com/blader/humanizer)**, de **Siqi Chen
+  (blader)** — skill MIT de revisão de texto que inspirou a passada de
+  naturalidade nos roteiros antes da narração.
+
+Este repositório não inclui código, áudio, imagem nem texto desses
+criadores; os créditos acima são de inspiração e das ferramentas do
+fluxo. Todo o código daqui é original.
+
 ## Licença
 
 MIT — veja [LICENSE](LICENSE). Copyright (c) 2026 Beto Sassa.
