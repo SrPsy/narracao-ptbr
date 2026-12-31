@@ -129,12 +129,6 @@ o vídeo.
 Os créditos do conteúdo e das ferramentas que inspiraram este fluxo vão
 para os criadores originais:
 
-- **@aprendefatos** (TikTok) — referência de formato de vídeo curto de
-  curiosidade: um tema só, situação real, participação do público e
-  duração de 60–75 segundos, que definiu a meta do estimador de duração.
-- **Arquivo do Medo (@arquivodomedo3)** (TikTok) — referência de
-  narração de terror em frases curtas com pausas dramáticas, que inspirou
-  a quebra de roteiro frase a frase.
 - **[Pocket TTS](https://github.com/kyutai-labs/pocket-tts)**, da
   **Kyutai** (autores: Manu Orsini, Simon Rouard, Gabriel De Marmiesse,
   Václav Volhejn, Neil Zeghidour e Alexandre Défossez) — TTS open source
